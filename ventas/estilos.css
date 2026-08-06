@@ -1,0 +1,85 @@
+.theme-blue {
+	min-height: 100vh;
+	background: linear-gradient(180deg, #eaf4ff 0%, #cfe8ff 100%);
+	color: #073763;
+}
+.theme-blue .card {
+	background: rgba(255,255,255,0.95);
+	border: 2px solid #0d6efd;
+	box-shadow: 0 8px 24px rgba(13,110,253,0.12);
+}
+.btn-login {
+	background-color: #0d6efd;
+	color: #fff;
+	border: none;
+}
+
+.navbar-blue {
+    background: linear-gradient(90deg, #0d6efd 0%, #0a58ca 100%);
+    color: #fff;
+}
+.navbar-blue .navbar-brand, .navbar-blue .nav-link { color: #fff; }
+.card-blue { border: 2px solid #0d6efd; box-shadow: 0 8px 24px rgba(13,110,253,0.12); }
+.btn-blue { background-color: #0d6efd; color: #fff; border: none; }
+
+.theme-red {
+	min-height: 100vh;
+	background: linear-gradient(180deg, #fff5f6 0%, #ffecec 100%);
+	color: #5a0b0b;
+}
+.navbar-red {
+	background: linear-gradient(90deg, #dc3545 0%, #b21f2d 100%);
+	color: #fff;
+}
+.navbar-red .navbar-brand, .navbar-red .nav-link {
+	color: #fff;
+}
+.card-red {
+	border: 2px solid #dc3545;
+	box-shadow: 0 8px 24px rgba(220,53,69,0.12);
+}
+.btn-red {
+	background-color: #dc3545;
+	color: #fff;
+	border: none;
+}
+
+/* Small helpers */
+.form-center { max-width: 380px; margin: 24px auto; }
+
+/* Pokémon image in login */
+.pokemon-img {
+	width: 120px;
+	height: auto;
+	display: block;
+	margin: 0 auto 12px;
+	border-radius: 12px;
+	box-shadow: 0 6px 18px rgba(13,110,253,0.12);
+}
+
+@keyframes float {
+	0% { transform: translateY(0); }
+	50% { transform: translateY(-12px); }
+	100% { transform: translateY(0); }
+}
+.pokemon-animate {
+	animation: float 3s ease-in-out infinite;
+	transition: transform 0.2s ease;
+}
+.pokemon-animate:hover {
+	transform: translateY(-6px) scale(1.06);
+}
+
+/* Blue ambient tint for Pokémon image */
+.pokemon-blue {
+	filter: hue-rotate(200deg) saturate(130%) brightness(0.95);
+	background: radial-gradient(circle at 50% 30%, rgba(13,110,253,0.12), rgba(13,110,253,0.04));
+	padding: 8px;
+	border-radius: 14px;
+}
+
+/* Fade transition helper for Pokémon evolution */
+.pokemon-fade { transition: opacity 0.6s ease; opacity: 1; display: block; }
+.pokemon-fade.hidden { opacity: 0; }
+.pokemon-container { width: 120px; margin: 0 auto 12px; }
+
